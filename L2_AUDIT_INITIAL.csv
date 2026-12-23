@@ -1,0 +1,17 @@
+﻿Colonne,Type_observe,Valeurs_manquantes
+FlightDate,datetime64[us],0
+Airline,category,0
+Flight_Number_Marketing_Airline,int64,0
+Origin,category,0
+OriginCityName,category,0
+OriginStateName,category,0
+Dest,category,0
+DestCityName,category,0
+DestStateName,category,0
+CRSDepTime,int64,0
+Cancelled,bool,0
+Diverted,bool,0
+DepDelayMinutes,float64,212055
+ArrDelayMinutes,float64,224348
+ArrDel15,float64,224348
+Distance,float64,0

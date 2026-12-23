@@ -1,0 +1,380 @@
+aeroport_key,code,ville,etat
+1,ABE,"Allentown/Bethlehem/Easton, PA",Pennsylvania
+2,ABI,"Abilene, TX",Texas
+3,ABQ,"Albuquerque, NM",New Mexico
+4,ABR,"Aberdeen, SD",South Dakota
+5,ABY,"Albany, GA",Georgia
+6,ACK,"Nantucket, MA",Massachusetts
+7,ACT,"Waco, TX",Texas
+8,ACV,"Arcata/Eureka, CA",California
+9,ACY,"Atlantic City, NJ",New Jersey
+10,ADK,"Adak Island, AK",Alaska
+11,ADQ,"Kodiak, AK",Alaska
+12,AEX,"Alexandria, LA",Louisiana
+13,AGS,"Augusta, GA",Georgia
+14,AKN,"King Salmon, AK",Alaska
+15,ALB,"Albany, NY",New York
+16,ALO,"Waterloo, IA",Iowa
+17,ALS,"Alamosa, CO",Colorado
+18,ALW,"Walla Walla, WA",Washington
+19,AMA,"Amarillo, TX",Texas
+20,ANC,"Anchorage, AK",Alaska
+21,APN,"Alpena, MI",Michigan
+22,ART,"Watertown, NY",New York
+23,ASE,"Aspen, CO",Colorado
+24,ATL,"Atlanta, GA",Georgia
+25,ATW,"Appleton, WI",Wisconsin
+26,ATY,"Watertown, SD",South Dakota
+27,AUS,"Austin, TX",Texas
+28,AVL,"Asheville, NC",North Carolina
+29,AVP,"Scranton/Wilkes-Barre, PA",Pennsylvania
+30,AZA,"Phoenix, AZ",Arizona
+31,AZO,"Kalamazoo, MI",Michigan
+32,BDL,"Hartford, CT",Connecticut
+33,BET,"Bethel, AK",Alaska
+34,BFF,"Scottsbluff, NE",Nebraska
+35,BFL,"Bakersfield, CA",California
+36,BFM,"Mobile, AL",Alabama
+37,BGM,"Binghamton, NY",New York
+38,BGR,"Bangor, ME",Maine
+39,BHM,"Birmingham, AL",Alabama
+40,BIL,"Billings, MT",Montana
+41,BIS,"Bismarck/Mandan, ND",North Dakota
+42,BJI,"Bemidji, MN",Minnesota
+43,BLI,"Bellingham, WA",Washington
+44,BLV,"Belleville, IL",Illinois
+45,BMI,"Bloomington/Normal, IL",Illinois
+46,BNA,"Nashville, TN",Tennessee
+47,BOI,"Boise, ID",Idaho
+48,BOS,"Boston, MA",Massachusetts
+49,BPT,"Beaumont/Port Arthur, TX",Texas
+50,BQK,"Brunswick, GA",Georgia
+51,BQN,"Aguadilla, PR",Puerto Rico
+52,BRD,"Brainerd, MN",Minnesota
+53,BRO,"Brownsville, TX",Texas
+54,BRW,"Barrow, AK",Alaska
+55,BTM,"Butte, MT",Montana
+56,BTR,"Baton Rouge, LA",Louisiana
+57,BTV,"Burlington, VT",Vermont
+58,BUF,"Buffalo, NY",New York
+59,BUR,"Burbank, CA",California
+60,BWI,"Baltimore, MD",Maryland
+61,BZN,"Bozeman, MT",Montana
+62,CAE,"Columbia, SC",South Carolina
+63,CAK,"Akron, OH",Ohio
+64,CDB,"Cold Bay, AK",Alaska
+65,CDC,"Cedar City, UT",Utah
+66,CDV,"Cordova, AK",Alaska
+67,CGI,"Cape Girardeau, MO",Missouri
+68,CHA,"Chattanooga, TN",Tennessee
+69,CHO,"Charlottesville, VA",Virginia
+70,CHS,"Charleston, SC",South Carolina
+71,CID,"Cedar Rapids/Iowa City, IA",Iowa
+72,CIU,"Sault Ste. Marie, MI",Michigan
+73,CKB,"Clarksburg/Fairmont, WV",West Virginia
+74,CLE,"Cleveland, OH",Ohio
+75,CLL,"College Station/Bryan, TX",Texas
+76,CLT,"Charlotte, NC",North Carolina
+77,CMH,"Columbus, OH",Ohio
+78,CMI,"Champaign/Urbana, IL",Illinois
+79,CMX,"Hancock/Houghton, MI",Michigan
+80,CNY,"Moab, UT",Utah
+81,COD,"Cody, WY",Wyoming
+82,COS,"Colorado Springs, CO",Colorado
+83,COU,"Columbia, MO",Missouri
+84,CPR,"Casper, WY",Wyoming
+85,CRP,"Corpus Christi, TX",Texas
+86,CRW,"Charleston/Dunbar, WV",West Virginia
+87,CSG,"Columbus, GA",Georgia
+88,CVG,"Cincinnati, OH",Kentucky
+89,CWA,"Mosinee, WI",Wisconsin
+90,CYS,"Cheyenne, WY",Wyoming
+91,DAB,"Daytona Beach, FL",Florida
+92,DAL,"Dallas, TX",Texas
+93,DAY,"Dayton, OH",Ohio
+94,DBQ,"Dubuque, IA",Iowa
+95,DCA,"Washington, DC",Virginia
+96,DDC,"Dodge City, KS",Kansas
+97,DEC,"Decatur, IL",Illinois
+98,DEN,"Denver, CO",Colorado
+99,DFW,"Dallas/Fort Worth, TX",Texas
+100,DHN,"Dothan, AL",Alabama
+101,DIK,"Dickinson, ND",North Dakota
+102,DLG,"Dillingham, AK",Alaska
+103,DLH,"Duluth, MN",Minnesota
+104,DRO,"Durango, CO",Colorado
+105,DRT,"Del Rio, TX",Texas
+106,DSM,"Des Moines, IA",Iowa
+107,DTW,"Detroit, MI",Michigan
+108,DUT,"Unalaska, AK",Alaska
+109,DVL,"Devils Lake, ND",North Dakota
+110,EAR,"Kearney, NE",Nebraska
+111,EAT,"Wenatchee, WA",Washington
+112,EAU,"Eau Claire, WI",Wisconsin
+113,ECP,"Panama City, FL",Florida
+114,EGE,"Eagle, CO",Colorado
+115,EKO,"Elko, NV",Nevada
+116,ELM,"Elmira/Corning, NY",New York
+117,ELP,"El Paso, TX",Texas
+118,ERI,"Erie, PA",Pennsylvania
+119,ESC,"Escanaba, MI",Michigan
+120,EUG,"Eugene, OR",Oregon
+121,EVV,"Evansville, IN",Indiana
+122,EWN,"New Bern/Morehead/Beaufort, NC",North Carolina
+123,EWR,"Newark, NJ",New Jersey
+124,EYW,"Key West, FL",Florida
+125,FAI,"Fairbanks, AK",Alaska
+126,FAR,"Fargo, ND",North Dakota
+127,FAT,"Fresno, CA",California
+128,FAY,"Fayetteville, NC",North Carolina
+129,FCA,"Kalispell, MT",Montana
+130,FLG,"Flagstaff, AZ",Arizona
+131,FLL,"Fort Lauderdale, FL",Florida
+132,FLO,"Florence, SC",South Carolina
+133,FNT,"Flint, MI",Michigan
+134,FOD,"Fort Dodge, IA",Iowa
+135,FSD,"Sioux Falls, SD",South Dakota
+136,FSM,"Fort Smith, AR",Arkansas
+137,FWA,"Fort Wayne, IN",Indiana
+138,GCC,"Gillette, WY",Wyoming
+139,GCK,"Garden City, KS",Kansas
+140,GEG,"Spokane, WA",Washington
+141,GFK,"Grand Forks, ND",North Dakota
+142,GGG,"Longview, TX",Texas
+143,GJT,"Grand Junction, CO",Colorado
+144,GNV,"Gainesville, FL",Florida
+145,GPT,"Gulfport/Biloxi, MS",Mississippi
+146,GRB,"Green Bay, WI",Wisconsin
+147,GRI,"Grand Island, NE",Nebraska
+148,GRK,"Killeen, TX",Texas
+149,GRR,"Grand Rapids, MI",Michigan
+150,GSO,"Greensboro/High Point, NC",North Carolina
+151,GSP,"Greer, SC",South Carolina
+152,GTF,"Great Falls, MT",Montana
+153,GTR,"Columbus, MS",Mississippi
+154,GUC,"Gunnison, CO",Colorado
+155,GUM,"Guam, TT",U.S. Pacific Trust Territories and Possessions
+156,HDN,"Hayden, CO",Colorado
+157,HGR,"Hagerstown, MD",Maryland
+158,HHH,"Hilton Head, SC",South Carolina
+159,HIB,"Hibbing, MN",Minnesota
+160,HLN,"Helena, MT",Montana
+161,HNL,"Honolulu, HI",Hawaii
+162,HOB,"Hobbs, NM",New Mexico
+163,HOU,"Houston, TX",Texas
+164,HPN,"White Plains, NY",New York
+165,HRL,"Harlingen/San Benito, TX",Texas
+166,HSV,"Huntsville, AL",Alabama
+167,HTS,"Ashland, WV",West Virginia
+168,HVN,"New Haven, CT",Connecticut
+169,HYS,"Hays, KS",Kansas
+170,IAD,"Washington, DC",Virginia
+171,IAG,"Niagara Falls, NY",New York
+172,IAH,"Houston, TX",Texas
+173,ICT,"Wichita, KS",Kansas
+174,IDA,"Idaho Falls, ID",Idaho
+175,ILG,"Wilmington, DE",Delaware
+176,ILM,"Wilmington, NC",North Carolina
+177,IMT,"Iron Mountain/Kingsfd, MI",Michigan
+178,IND,"Indianapolis, IN",Indiana
+179,INL,"International Falls, MN",Minnesota
+180,IPT,"Williamsport, PA",Pennsylvania
+181,ISN,"Williston, ND",North Dakota
+182,ISP,"Islip, NY",New York
+183,ITH,"Ithaca/Cortland, NY",New York
+184,ITO,"Hilo, HI",Hawaii
+185,JAC,"Jackson, WY",Wyoming
+186,JAN,"Jackson/Vicksburg, MS",Mississippi
+187,JAX,"Jacksonville, FL",Florida
+188,JFK,"New York, NY",New York
+189,JHM,"Kapalua, HI",Hawaii
+190,JLN,"Joplin, MO",Missouri
+191,JMS,"Jamestown, ND",North Dakota
+192,JNU,"Juneau, AK",Alaska
+193,JST,"Johnstown, PA",Pennsylvania
+194,KOA,"Kona, HI",Hawaii
+195,KTN,"Ketchikan, AK",Alaska
+196,LAN,"Lansing, MI",Michigan
+197,LAR,"Laramie, WY",Wyoming
+198,LAS,"Las Vegas, NV",Nevada
+199,LAW,"Lawton/Fort Sill, OK",Oklahoma
+200,LAX,"Los Angeles, CA",California
+201,LBB,"Lubbock, TX",Texas
+202,LBE,"Latrobe, PA",Pennsylvania
+203,LBF,"North Platte, NE",Nebraska
+204,LBL,"Liberal, KS",Kansas
+205,LCH,"Lake Charles, LA",Louisiana
+206,LCK,"Columbus, OH",Ohio
+207,LEX,"Lexington, KY",Kentucky
+208,LFT,"Lafayette, LA",Louisiana
+209,LGA,"New York, NY",New York
+210,LGB,"Long Beach, CA",California
+211,LIH,"Lihue, HI",Hawaii
+212,LIT,"Little Rock, AR",Arkansas
+213,LNK,"Lincoln, NE",Nebraska
+214,LNY,"Lanai, HI",Hawaii
+215,LRD,"Laredo, TX",Texas
+216,LSE,"La Crosse, WI",Wisconsin
+217,LWB,"Lewisburg, WV",West Virginia
+218,LWS,"Lewiston, ID",Idaho
+219,LYH,"Lynchburg, VA",Virginia
+220,MAF,"Midland/Odessa, TX",Texas
+221,MBS,"Saginaw/Bay City/Midland, MI",Michigan
+222,MCI,"Kansas City, MO",Missouri
+223,MCO,"Orlando, FL",Florida
+224,MCW,"Mason City, IA",Iowa
+225,MDT,"Harrisburg, PA",Pennsylvania
+226,MDW,"Chicago, IL",Illinois
+227,MEI,"Meridian, MS",Mississippi
+228,MEM,"Memphis, TN",Tennessee
+229,MFE,"Mission/McAllen/Edinburg, TX",Texas
+230,MFR,"Medford, OR",Oregon
+231,MGM,"Montgomery, AL",Alabama
+232,MHK,"Manhattan/Ft. Riley, KS",Kansas
+233,MHT,"Manchester, NH",New Hampshire
+234,MIA,"Miami, FL",Florida
+235,MKE,"Milwaukee, WI",Wisconsin
+236,MKG,"Muskegon, MI",Michigan
+237,MKK,"Hoolehua, HI",Hawaii
+238,MLB,"Melbourne, FL",Florida
+239,MLI,"Moline, IL",Illinois
+240,MLU,"Monroe, LA",Louisiana
+241,MMH,"Mammoth Lakes, CA",California
+242,MOB,"Mobile, AL",Alabama
+243,MOT,"Minot, ND",North Dakota
+244,MQT,"Marquette, MI",Michigan
+245,MRY,"Monterey, CA",California
+246,MSN,"Madison, WI",Wisconsin
+247,MSO,"Missoula, MT",Montana
+248,MSP,"Minneapolis, MN",Minnesota
+249,MSY,"New Orleans, LA",Louisiana
+250,MTJ,"Montrose/Delta, CO",Colorado
+251,MYR,"Myrtle Beach, SC",South Carolina
+252,OAJ,"Jacksonville/Camp Lejeune, NC",North Carolina
+253,OAK,"Oakland, CA",California
+254,OGD,"Ogden, UT",Utah
+255,OGG,"Kahului, HI",Hawaii
+256,OGS,"Ogdensburg, NY",New York
+257,OKC,"Oklahoma City, OK",Oklahoma
+258,OMA,"Omaha, NE",Nebraska
+259,OME,"Nome, AK",Alaska
+260,ONT,"Ontario, CA",California
+261,ORD,"Chicago, IL",Illinois
+262,ORF,"Norfolk, VA",Virginia
+263,ORH,"Worcester, MA",Massachusetts
+264,OTH,"North Bend/Coos Bay, OR",Oregon
+265,OTZ,"Kotzebue, AK",Alaska
+266,OWB,"Owensboro, KY",Kentucky
+267,PAE,"Everett, WA",Washington
+268,PAH,"Paducah, KY",Kentucky
+269,PBG,"Plattsburgh, NY",New York
+270,PBI,"West Palm Beach/Palm Beach, FL",Florida
+271,PDX,"Portland, OR",Oregon
+272,PGD,"Punta Gorda, FL",Florida
+273,PGV,"Greenville, NC",North Carolina
+274,PHF,"Newport News/Williamsburg, VA",Virginia
+275,PHL,"Philadelphia, PA",Pennsylvania
+276,PHX,"Phoenix, AZ",Arizona
+277,PIA,"Peoria, IL",Illinois
+278,PIB,"Hattiesburg/Laurel, MS",Mississippi
+279,PIE,"St. Petersburg, FL",Florida
+280,PIH,"Pocatello, ID",Idaho
+281,PIR,"Pierre, SD",South Dakota
+282,PIT,"Pittsburgh, PA",Pennsylvania
+283,PLN,"Pellston, MI",Michigan
+284,PNS,"Pensacola, FL",Florida
+285,PPG,"Pago Pago, TT",U.S. Pacific Trust Territories and Possessions
+286,PQI,"Presque Isle/Houlton, ME",Maine
+287,PRC,"Prescott, AZ",Arizona
+288,PSC,"Pasco/Kennewick/Richland, WA",Washington
+289,PSE,"Ponce, PR",Puerto Rico
+290,PSG,"Petersburg, AK",Alaska
+291,PSM,"Portsmouth, NH",New Hampshire
+292,PSP,"Palm Springs, CA",California
+293,PUB,"Pueblo, CO",Colorado
+294,PUW,"Pullman, WA",Washington
+295,PVD,"Providence, RI",Rhode Island
+296,PVU,"Provo, UT",Utah
+297,PWM,"Portland, ME",Maine
+298,RAP,"Rapid City, SD",South Dakota
+299,RDD,"Redding, CA",California
+300,RDM,"Bend/Redmond, OR",Oregon
+301,RDU,"Raleigh/Durham, NC",North Carolina
+302,RFD,"Rockford, IL",Illinois
+303,RHI,"Rhinelander, WI",Wisconsin
+304,RIC,"Richmond, VA",Virginia
+305,RIW,"Riverton/Lander, WY",Wyoming
+306,RKS,"Rock Springs, WY",Wyoming
+307,RNO,"Reno, NV",Nevada
+308,ROA,"Roanoke, VA",Virginia
+309,ROC,"Rochester, NY",New York
+310,ROW,"Roswell, NM",New Mexico
+311,RST,"Rochester, MN",Minnesota
+312,RSW,"Fort Myers, FL",Florida
+313,SAF,"Santa Fe, NM",New Mexico
+314,SAN,"San Diego, CA",California
+315,SAT,"San Antonio, TX",Texas
+316,SAV,"Savannah, GA",Georgia
+317,SBA,"Santa Barbara, CA",California
+318,SBN,"South Bend, IN",Indiana
+319,SBP,"San Luis Obispo, CA",California
+320,SBY,"Salisbury, MD",Maryland
+321,SCC,"Deadhorse, AK",Alaska
+322,SCE,"State College, PA",Pennsylvania
+323,SCK,"Stockton, CA",California
+324,SDF,"Louisville, KY",Kentucky
+325,SEA,"Seattle, WA",Washington
+326,SFB,"Sanford, FL",Florida
+327,SFO,"San Francisco, CA",California
+328,SGF,"Springfield, MO",Missouri
+329,SGU,"St. George, UT",Utah
+330,SHD,"Staunton, VA",Virginia
+331,SHR,"Sheridan, WY",Wyoming
+332,SHV,"Shreveport, LA",Louisiana
+333,SIT,"Sitka, AK",Alaska
+334,SJC,"San Jose, CA",California
+335,SJT,"San Angelo, TX",Texas
+336,SJU,"San Juan, PR",Puerto Rico
+337,SLC,"Salt Lake City, UT",Utah
+338,SLN,"Salina, KS",Kansas
+339,SMF,"Sacramento, CA",California
+340,SMX,"Santa Maria, CA",California
+341,SNA,"Santa Ana, CA",California
+342,SPI,"Springfield, IL",Illinois
+343,SPN,"Saipan, TT",U.S. Pacific Trust Territories and Possessions
+344,SPS,"Wichita Falls, TX",Texas
+345,SRQ,"Sarasota/Bradenton, FL",Florida
+346,STC,"St. Cloud, MN",Minnesota
+347,STL,"St. Louis, MO",Missouri
+348,STS,"Santa Rosa, CA",California
+349,STT,"Charlotte Amalie, VI",U.S. Virgin Islands
+350,STX,"Christiansted, VI",U.S. Virgin Islands
+351,SUN,"Sun Valley/Hailey/Ketchum, ID",Idaho
+352,SUX,"Sioux City, IA",Iowa
+353,SWF,"Newburgh/Poughkeepsie, NY",New York
+354,SWO,"Stillwater, OK",Oklahoma
+355,SYR,"Syracuse, NY",New York
+356,TLH,"Tallahassee, FL",Florida
+357,TOL,"Toledo, OH",Ohio
+358,TPA,"Tampa, FL",Florida
+359,TRI,"Bristol/Johnson City/Kingsport, TN",Tennessee
+360,TTN,"Trenton, NJ",New Jersey
+361,TUL,"Tulsa, OK",Oklahoma
+362,TUS,"Tucson, AZ",Arizona
+363,TVC,"Traverse City, MI",Michigan
+364,TWF,"Twin Falls, ID",Idaho
+365,TXK,"Texarkana, AR",Arkansas
+366,TYR,"Tyler, TX",Texas
+367,TYS,"Knoxville, TN",Tennessee
+368,UIN,"Quincy, IL",Illinois
+369,USA,"CONCORD, NC",North Carolina
+370,VCT,"Victoria, TX",Texas
+371,VEL,"Vernal, UT",Utah
+372,VLD,"Valdosta, GA",Georgia
+373,VPS,"Valparaiso, FL",Florida
+374,WRG,"Wrangell, AK",Alaska
+375,XNA,"Fayetteville, AR",Arkansas
+376,XWA,"Williston, ND",North Dakota
+377,YAK,"Yakutat, AK",Alaska
+378,YKM,"Yakima, WA",Washington
+379,YUM,"Yuma, AZ",Arizona

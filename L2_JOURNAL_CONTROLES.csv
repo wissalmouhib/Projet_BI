@@ -1,0 +1,6 @@
+﻿Etape,Condition_conservee,Retirees,Restantes,Annules,Deroutes,Minutes_retard_arrivee
+0,Staging dédoublonné,0,5092449,214511,9836,53883669
+1,Date valide,0,5092449,214511,9836,53883669
+2,Compagnie présente,0,5092449,214511,9836,53883669
+3,Aéroports présents,0,5092449,214511,9836,53883669
+4,Distance > 0,0,5092449,214511,9836,53883669

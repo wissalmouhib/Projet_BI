@@ -1,0 +1,9 @@
+Controle,OK
+Clés dim_date uniques,True
+Clés dim_compagnie uniques,True
+Clés dim_aeroport uniques,True
+Clés dim_tranche_horaire uniques,True
+Clé du fait unique,True
+Aucune clé orpheline,True
+Lignes du fait = lignes préparées,True
+Minutes de retard réconciliées,True

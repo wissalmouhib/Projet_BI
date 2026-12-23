@@ -1,0 +1,4 @@
+annee,vols,jours,annules,deroutes,arrives,en_retard,retard_moyen_arrivee,vols_par_jour,taux_annulation_pct,taux_deroutement_pct,taux_ponctualite_pct,evolution_vs_2019_pct
+2019,1910836,90,51464,4367,1855005,366801,14.51,21231.51,2.69,0.23,80.23,0.0
+2020,1984933,91,132787,3346,1848799,244465,9.45,21812.45,6.69,0.17,86.78,3.88
+2021,1196680,90,30260,2123,1164297,132794,8.16,13296.44,2.53,0.18,88.59,-37.37
